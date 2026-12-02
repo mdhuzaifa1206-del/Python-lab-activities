@@ -1,0 +1,6 @@
+09:00 INFO System booted
+09:12 ERROR Disk read failure
+09:30 WARNING CPU temperature high
+09:45 ERROR Network timeout
+10:01 ERROR Service crashed
+10:15 INFO Service restarted

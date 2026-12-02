@@ -1,0 +1,11 @@
+[
+    {"timestamp": "14:00", "level": "INFO", "message": "Server booted"},
+    {"timestamp": "14:03", "level": "INFO", "message": "Config loaded"},
+    {"timestamp": "14:07", "level": "WARNING", "message": "High CPU usage"},
+    {"timestamp": "14:12", "level": "ERROR", "message": "Payment gateway timeout"},
+    {"timestamp": "14:18", "level": "WARNING", "message": "Disk space below 15%"},
+    {"timestamp": "14:25", "level": "ERROR", "message": "Null pointer in checkout"},
+    {"timestamp": "14:31", "level": "ERROR", "message": "Email service unreachable"},
+    {"timestamp": "14:40", "level": "INFO", "message": "Backup completed"},
+    {"timestamp": "14:55", "level": "INFO", "message": "Server shutdown"}
+]
